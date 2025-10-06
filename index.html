@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Auto Image Gallery</title>
+  <link rel="preload" as="image" href="images/fog.jpg">
+  <link rel="preload" as="image" href="images/nature.jpg">
+  <link rel="preload" as="image" href="images/sky.jpg">
+  <link rel="preload" as="image" href="images/wall.jpg">
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <div class="gallery-container">
+    <h1> My Image Gallery ✨</h1>
+
+    <div class="image-box">
+      
+       <img id="galleryImage" src="images/fog.jpg" alt="Gallery Image"  class="loaded" />
+
+    </div>
+
+    <button id="downloadBtn">Download This Image</button>
+  </div>
+
+  <footer>
+    Code-crafted by <strong>Kiran Aajage</strong>
+  </footer>
+</body>
+</html>
